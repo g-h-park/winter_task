@@ -1,0 +1,19 @@
+wall_follow_node:
+  ros__parameters:
+    # follow_side: 1.0  # 1.0: Left wall, -1.0: Right wall
+
+    kp: 2.5
+    ki: 0.0
+    kd: 0.1
+
+    max_velocity: 2.0
+    min_velocity: 1.0
+
+    # L = v * lookahead_ratio + lookahead_offset
+    # lookahead_ratio: 0.2
+    # lookahead_offset: 0.3
+    #min_lookahead: 0.3
+    #max_lookahead: 1.0
+    desired_distance: 1.0
+
+    theta: 45.0  # in degrees

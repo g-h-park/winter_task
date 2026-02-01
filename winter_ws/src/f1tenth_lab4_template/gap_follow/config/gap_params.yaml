@@ -1,0 +1,14 @@
+reactive_node:
+  ros__parameters:
+    max_lidar_range : 3.0
+    min_lidar_range : 0.2
+    disparity_threshold : 0.4
+    car_width : 1.1
+    safety_margin : 30
+    start_fov : 250
+    end_fov : 830
+
+    max_vel : 5.0
+    min_vel : 0.6
+    WHEELBASE : 0.33
+    MAX_LAT_ACCEL : 4.5
